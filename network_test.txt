@@ -1,0 +1,12 @@
+IP Address:
+<your IP address here>
+
+Ping to google.com:
+<output from ping -c 4 google.com>
+
+nslookup for google.com:
+<output from nslookup google.com>
+hostname -I              # Your device’s IP
+ping -c 4 google.com     # Ping results
+nslookup google.com      # Domain name & IP
+
